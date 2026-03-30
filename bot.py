@@ -13,10 +13,10 @@ from pp_gate import PayPal_1
 # ============================================
 # CONFIGURATION
 # ============================================
-BOT_TOKEN = "8194678632:AAFNOzlyi5xETfiRPPtpQrQGNplgcEqP2AY"  
-OWNER_ID = 1013384909  
-OWNER_USERNAME = "o8380"  
-OWNER_NAME = "Mustafa"  
+BOT_TOKEN = "8793066790:AAGWvM7ULNIUsM5IXmbsH6a6FjVnPsNFiJ0"  
+OWNER_ID = 7696619693 
+OWNER_USERNAME = "rylaxtech"  
+OWNER_NAME = "𝐑𝐲𝐥𝐚𝐱 𝐓𝐞𝐜𝐡"  
 
 # Channels for sending results (leave empty to disable)
 CHANNEL_FULL = ""  
